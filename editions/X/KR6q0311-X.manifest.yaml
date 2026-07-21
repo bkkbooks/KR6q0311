@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0311_000-X.yaml, hash: 'sha256:f63dbe9e483c9da9243eaac6bbf4fe706de09dcb79393c87f6a6e840ad92193d'}
+  - {seq: 0, filename: KR6q0311_000-X.yaml, hash: 'sha256:08f794f9ed39e451fbe73221b96fb5fb2d7d7628db5430a94ca6dd66a318ddd0'}
   - {seq: 1, filename: KR6q0311_001-X.yaml, hash: 'sha256:5dda7120edf4f7dea8b7d13492da3b05c309195a7237abaf3ed439f62440aba7'}
   - {seq: 2, filename: KR6q0311_002-X.yaml, hash: 'sha256:af4b66304a13d05ff6f3d6fb812d358e56dbb53b6adc1c66cbcabe0118ea4da7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0311_000-X.markers.yaml, hash: 'sha256:baa28b4c71c56ab21c5da8857fd26ae9dc7ae627a6ec192b8391fc4535a07360'}
+  - {seq: 0, role: markers, filename: assets/KR6q0311_000-X.markers.yaml, hash: 'sha256:aecad1d4f1a7ac8b0b5c7d4090e205fcf62d231c721647668aac3c77435c0f8a'}
   - {seq: 1, role: markers, filename: assets/KR6q0311_001-X.markers.yaml, hash: 'sha256:b4f58e1583dcedd8ec41e2fb4d2202b12b2de79537bbdbd8a0c74e45bb7146a1'}
   - {seq: 2, role: markers, filename: assets/KR6q0311_002-X.markers.yaml, hash: 'sha256:5f324c85801d5ab0a827011ad64ea3a149f29aca1bc6fd7a13ac21824242984a'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0311_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1377-A 松源和尚語錄序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0311_X_000-mulu-2
     span:
-    - front
+    - body
     - 344
     - 344
   label: No. 1377-B
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0311_X_000-mulu-3
     span:
-    - front
+    - body
     - 459
     - 459
   label: No. 1377-C
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0311_X_000-mulu-4
     span:
-    - front
+    - body
     - 865
     - 865
   label: 目次
@@ -1067,4 +1067,4 @@ table_of_contents:
   label: No. 1377-G
   type: mulu
   level: 1
-hash: sha256:77bd15f98e25f2612029428eeb1178b5fee61f500b6b07d5442dae046b0df4e6
+hash: sha256:62b7ef99f0229bca2717802f71a5ff86a2db38ebf673868361b195ec00d81506
